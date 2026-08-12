@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FORM</title>
+    <body>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>User login</legend>
+                <p>
+            <label for="email">Email Address :</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email Address" required><br>
+            </p>
+            <p>
+            <label for="password">password :</label><br>
+            <input type="password" id="password" name="password" placeholder="enter yuor password" required pattern="[0-5]{2}[A-Z]{2}[@,#,$,!]{1}[0-9]{3,6}">
+            <br>
+            </p>
+            <p>
+            <label for="Role">--Select role-- </label><br>
+            <select id="Role" name="role"  required>
+                <option value="select Role">Select role</option>
+                <option value="student">student</option>
+                <option value="Faculty">Faculty</option>
+                <option value="Coordinator">Coordinator</option>
+                <option value="HOD">HOD</option>
+            </select><br>
+            </p>
+            <p>
+            <label for="remember">Remember me</label>
+            <input type="checkbox" id="remember" name="remember" value="yes"><br>
+            </p>
+            <p>
+                <button type="submit">login</button>
+                <button type="reset">clear</button>
+            </p>
+            <label>
+                <input type="radio" name="batch" value="A">
+                batch A
+            </label>
+            <label>
+                <input type="radio" name="batch" value="B">
+                batch b 
+            </label>
+            </fieldset>
+
+        </form>
+    </body>
+</head>
+</html>
